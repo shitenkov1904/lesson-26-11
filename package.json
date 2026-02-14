@@ -9,16 +9,12 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/e-orlovskiy/test.git"
+		"url": "git+https://github.com/shitenkov1904/lesson-26-11.git"
 	},
 	"keywords": [],
 	"author": "",
 	"license": "ISC",
 	"type": "module",
-	"bugs": {
-		"url": "https://github.com/e-orlovskiy/test/issues"
-	},
-	"homepage": "https://github.com/e-orlovskiy/test#readme",
 	"dependencies": {
 		"express": "^5.2.1",
 		"nodemon": "^3.1.11"
