@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+ <meta charset="UTF-8">
+ <title>To-Do List</title>
+</head>
+<body>
+ <h1>Добавить задачу</h1>
+ <form id="taskForm">
+ <input type="text" id="title" placeholder="Название" required>
+ <textarea id="description" placeholder="Описание"></textarea>
+ <label>
+ <input type="checkbox" id="completed"> Завершено
+ </label>
+ <button type="submit">Добавить задачу</button>
+ </form>
+
+ <h2>Список задач</h2>
+ <ul id="taskList"></ul>
+<script src="script.js"></script>
+</body>
+</html>
