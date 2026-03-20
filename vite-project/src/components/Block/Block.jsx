@@ -1,11 +1,12 @@
 import './Block.css'
 
-function Block({ backgroundColor, counter, onClick, border }) {
+function Block({ backgroundColor, counter, onClick, border, backgroundImg }) {
 	return (
 		<div
 			style={{ 
 				backgroundColor: backgroundColor,
-				border: border 
+				border: border, 
+				backgroundImage: backgroundImg,
 			}}
 			className='block'
 			onClick={onClick}
