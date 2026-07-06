@@ -1,26 +1,14 @@
 import { generateTokens } from '../utils/generateTokens.js'
 import jwt from 'jsonwebtoken'
-import express from 'express'
-import model from '../models/'
-const app = express()
 export const register = async (req, res, next) => {
 	try {
 		const { username, email, password } = req.body
 		console.log('register')
-		return res.status(201).json({
-			message: 'register'
-		})
-		// 1. проверить существует ли пользователь с таким username или email в БД
-		// 2. если существует - говорим, что уже такой пользовать есть
-		/*
 			if (userExists){
 				console.log('user already exists')
 				err.status(400)
 				throw new Error ('User with this email and/or username already exists')
 			}
-		*/
-		// 3. если нет - регистрируем, сохраняем (user.save), устанавливаем в куки токены
-		/*
 			const user = new User({
 				username,
 				email,
@@ -40,18 +28,26 @@ export const register = async (req, res, next) => {
 				maxAge: 15 * 60 * 1000, // 15 minutes
 				httpOnly: true
 			})
-		*/
-		// 4. Отправляем всё на клиент
+			return res.status(201).json({
+			message: 'register'
+		})
 	} catch (error) {
 		next(error)
 	}
 }
-
+const userExists=  (data)=>{
+	let a = false
+	 a =JSON.parse(get()).ForEach(el =>{
+	if(el.username == data.username || el.email == data.email){
+		return true
+			break 
+			}
+		})
+		return a
+}
 export const login = async (req, res, next) => {
 	try {
-		let q
-		app.get('/')
-		// логика логина
+
 	} catch (error) {
 		next(error)
 	}
